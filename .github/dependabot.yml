@@ -4,3 +4,7 @@ updates:
   directory: /
   schedule:
     interval: weekly
+  # The pr-title check requires a Conventional Commit title.
+  commit-message:
+    prefix: chore
+    include: scope
